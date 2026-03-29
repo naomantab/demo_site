@@ -1,139 +1,440 @@
 /* ==============================
-   Hero Section Styles
+   Color System
    ============================== */
-.hero-section {
-    background: linear-gradient(135deg, #f6d365, #fda085); /* Warm gradient */
-    color: #333;
-    padding: 80px 20px;
-    border-radius: 10px;
-    margin: 20px auto;
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-    text-align: center;
-}
-
-.hero-section h1 {
-    font-family: 'Georgia', serif;
-    font-size: 3em;
-    margin-bottom: 15px;
-}
-
-.hero-section p.lead {
-    font-size: 1.3em;
-}
-
-/* Custom Navbar Color */
-.custom-navbar {
-    background-color: #000000 !important; /* replace with your preferred color */
-}
-
-/* Navbar link colors */
-.custom-navbar .nav-link {
-    color: white !important;
-}
-
-.custom-navbar .nav-link:hover {
-    color: #ffd1c1 !important;
-}
-
-/* Navbar brand logo size */
-.custom-navbar .nav-logo {
-    height: 50px !important;   /* adjust smaller/larger as needed */
-    width: auto !important;
-    margin-right: 10px;
-}
-
-/* Optional: adjust brand text size */
-.custom-navbar .brand-text {
-    font-size: 20px;
-    font-weight: bold;
-    color: white;
+:root {
+    --bg-main: #1C3144;   /* main background */
+    --primary: #DCC48E;   /* gold / main accent */
+    --light: #EAEFD3;     /* light / soft contrast */
+    --muted: #B3C0A4;     /* muted text */
+    --accent: #B10F2E;    /* strong highlight */
 }
 
 /* ==============================
-   Cards Styling
+   Global Styles
+   ============================== */
+html, body {
+    background-color: var(--bg-main);
+    color: var(--light);
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.page-wrapper {
+    max-width: 800px;      /* limits page width */
+    margin: 0 auto;         /* centers the page */
+    padding: 0 20px;        /* space from edges on small screens */
+    display: flex;
+    flex-direction: column;
+    gap: 0px;              /* spacing between major sections */
+}
+
+/* ==============================
+   Logo
+   ============================== */
+.circular-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.social-icon {
+    width: 30px;            /* size of the icon */
+    height: 30px;
+    border-radius: 50%;     /* makes it circular */
+    object-fit: cover;      /* ensures image fits nicely */
+}
+
+/* ==============================
+   Hero Section
+   ============================== */
+.inside-hero {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(220, 196, 142, 0.2);
+    border-radius: 12px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.split-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Left content */
+.left-content h1, .left-content h2, .left-content h3 {
+    color: var(--primary);
+}
+
+.left-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.left-content p {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 600px;
+}
+
+/* Right box */
+.right-content {
+    flex: 1;
+    padding: 30px;
+    border-radius: 15px;
+
+    /* Glass effect */
+    background: rgba(234, 239, 211, 0.05);
+    border: 1px solid rgba(220, 196, 142, 0.3);
+
+    box-shadow: 0 0 20px rgba(255, 111, 97, 0.2);
+    transition: 0.3s;
+}
+
+.right-content:hover {
+    box-shadow: 0 0 30px rgba(255, 111, 97, 0.5);
+}
+
+/* Right box links */
+.right-content a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    padding: 12px;
+    text-decoration: none;
+    color: var(--light);
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.right-content i {
+    font-size: 1.2rem;
+}
+
+.right-content a:hover {
+    transform: translateX(5px);
+    background: var(--primary);
+    color: var(--bg-main);
+    box-shadow: 0 0 15px var(--primary);
+}
+
+/* ==============================
+   Responsive
+   ============================== */
+@media (max-width: 768px) {
+    .split-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left-content p {
+        margin: auto;
+    }
+
+    .right-content {
+        width: 100%;
+    }
+
+    .right-content a {
+        justify-content: center;
+    }
+}
+
+/* ==============================
+   Cards
    ============================== */
 .card {
     border-radius: 15px;
     box-shadow: 0 8px 16px rgba(0,0,0,0.15);
     transition: transform 0.3s, box-shadow 0.3s;
     cursor: pointer;
-    background-color: #fff;
+    background-color: rgba(234, 239, 211, 0.05);
+    color: var(--light);
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    box-shadow: 0 12px 24px rgba(255,111,97,0.25);
 }
 
 .card img {
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
-    height: 200px;           
-    width: 100%;             
-    object-fit: contain;     
-    background-color: #f0f0f0; 
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+    background-color: var(--light);
 }
 
 /* Card Titles & Text */
 .card-title {
     font-size: 1.5em;
     font-weight: bold;
-    color: #ff6f61; /* friendly accent color */
+    color: var(--primary);
 }
 
 .card-text {
     font-size: 1em;
-    color: #555;
+    color: var(--muted);
 }
 
-/* ==============================
-   Section Container
-   ============================== */
+/* Section Container */
 section.container {
     margin-top: 60px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
 }
 
+/* Timeline Box */
+.timeline-box {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px 30px;
+    border-radius: 15px;
+
+    /* Glass effect */
+    background: rgba(234, 239, 211, 0.08);
+    backdrop-filter: blur(12px);
+
+    /* Shadow */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+    border: 2px solid rgba(220, 196, 142, 0.3); /* gold-ish */
+}
+/* Timeline Box */
+.timeline-box {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px 30px;
+    border-radius: 15px;
+
+    /* Glass effect */
+    background: rgba(234, 239, 211, 0.08);
+    backdrop-filter: blur(12px);
+
+    /* Shadow */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+    border: 2px solid rgba(220, 196, 142, 0.3); /* gold-ish */
+}
+
+/* Timeline heading */
+.timeline-box h2 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+/* Timeline container */
+.timeline {
+    position: relative;
+    padding-left: 60px; /* space for vertical line + circles */
+}
+
+/* Vertical line */
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 4px;
+    height: 100%;
+    background: var(--muted);
+}
+
+/* Timeline items */
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+/* Timeline content wrapper */
+.timeline-item-content {
+    position: relative;
+    padding-left: 40px; /* space for horizontal line to content */
+}
+
+/* Circle on the line */
+.timeline-item-content::before {
+    content: "";
+    position: absolute;
+    left: -32px;  /* aligns circle on vertical line */
+    top: 0;       /* aligns with date/title */
+    width: 20px;
+    height: 20px;
+    background: var(--primary);
+    border-radius: 50%;
+    border: 4px solid var(--bg-main);
+    z-index: 1;
+    transition: 0.3s;
+}
+
+/* Horizontal line from vertical line to content */
+.timeline-item-content::after {
+    content: "";
+    position: absolute;
+    left: -12px;   /* start at vertical line */
+    top: 8px;      /* aligns with circle center */
+    width: 32px;
+    height: 4px;
+    background: var(--muted);
+    border-radius: 2px;
+}
+
+/* Hover effect for circle and horizontal line */
+.timeline-item-content:hover::before {
+    background: var(--accent);
+    box-shadow: 0 0 12px var(--accent);
+}
+
+.timeline-item-content:hover::after {
+    background: var(--accent);
+    box-shadow: 0 0 6px var(--accent);
+}
+
+/* Dates */
+.timeline-date {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Content */
+.timeline-content h3 {
+    font-size: 1.3rem;
+    margin: 0 0 5px 0;
+    color: var(--light);
+}
+
+.timeline-content p {
+    font-size: 1rem;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .timeline {
+        padding-left: 40px;
+    }
+
+    .timeline::before {
+        left: 15px;
+    }
+
+    .timeline-item-content::before {
+        left: 7px;
+        width: 16px;
+        height: 16px;
+        border: 3px solid var(--bg-main);
+    }
+
+    .timeline-item-content::after {
+        left: 23px;
+        width: 25px;
+        height: 3px;
+    }
+
+    .timeline-content h3 {
+        font-size: 1.1rem;
+    }
+}
+
+
+.skills-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+
+    background: rgba(220, 196, 142, 0.08);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    border: 1px solid rgba(220, 196, 142, 0.3);
+}
+
+.skills-section h2 {
+    text-align: center;
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Skill categories */
+.skills-category h3 {
+    font-size: 1.2rem;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+/* Skills list */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* Individual skill chips */
+.skill {
+    display: inline-block;
+    background: var(--muted);
+    color: var(--bg-main);
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.skill:hover {
+    background: var(--primary);
+    color: var(--bg-main);
+    transform: translateY(-1px);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 20px;
+    }
+
+    .skills-category h3 {
+        font-size: 1.1rem;
+    }
+
+    .skill {
+        font-size: 0.8rem;
+        padding: 4px 8px;
+    }
+}
 /* ==============================
-   Footer Styles
+   Footer
    ============================== */
 footer {
     font-size: 0.9em;
     letter-spacing: 0.5px;
     background: #222;
-    color: #fff;
+    color: var(--light);
     padding: 20px 0;
-}
-
-/* ==============================
-   Dark Mode Hero & Cards 
-   ============================== */
-.dark-mode .hero-section {
-    background: linear-gradient(135deg, #333, #555);
-    color: #fff;
-}
-
-.dark-mode .card {
-    background: #2a2a2a;
-    color: #eee;
-}
-
-.dark-mode .card-title {
-    color: #ffa07a;
-}
-
-/* ==============================
-   Responsive Adjustments
-   ============================== */
-@media (max-width: 768px) {
-    .hero-section h1 {
-        font-size: 2.2em;
-    }
-
-    .card img {
-        height: 180px;
-    }
-
-    .card-title {
-        font-size: 1.3em;
-    }
+    text-align: center;
 }

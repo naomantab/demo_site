@@ -14,23 +14,16 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 
-    <title>Home | My Personal Website</title>
+    <title>Naoman Tabassam</title>
 </head>
 <body>
-
-    <!-- Accessibility Controls -->
-    <div class="accessibility-controls">
-        <button id="darkModeBtn" aria-label="Toggle dark mode">🌙</button>
-        <button onclick="increaseFont()" aria-label="Increase font size">A+</button>
-        <button onclick="decreaseFont()" aria-label="Decrease font size">A-</button>
-    </div>
-
+    <div class="page-wrapper">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
         <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="static/logo.png" alt="Logo" class="nav-logo">
-                <span class="brand-text">My Personal Site</span>
+            <a class="navbar-brand" href="#home">
+                <img src="static/logo.png" alt="Logo" class="circular-img">
+                <span class="brand-text">Naoman Tabassam</span>
             </a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" 
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -38,24 +31,227 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ml-auto">
-                    <li class="nav-item active"><a class="nav-link" href="/">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/travel">Travel</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/cooking">Cooking</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
         </div>
-</nav>
+    </nav>
 
     <!-- Hero Section -->
     <br>
-    <header class="hero-section">
-        <div class="container text-center">
-            <h1 class="display-4">Welcome to My World!</h1>
-            <p class="lead">A personal space to share my story, travel adventures, and favorite recipes.</p>
+    <header id="about" class="hero-section">
+    <div class="inside-hero split-layout">
+        
+        <!-- LEFT: About Me -->
+        <div class="left-content">
+            <h1>👋 About me!</h1>
+            <p>
+                Im an aspiring software architect with a background in bioinformatics and partially qualified electrician.
+                I've also previously worked in clinical research and have been working on my tech skills at LaFosse Academy.
+            </p>
         </div>
-    </header>
+
+        <!-- RIGHT: Links -->
+        <div class="right-content">
+            <h3>Connect with me</h3>
+            <a href="https://github.com/naomantab" target="_blank">
+                <img src="static/github_logo.png" alt="GitHub Icon" class="social-icon"> GitHub
+            </a>
+
+            <a href="www.linkedin.com/in/naoman-tabassam">
+                <img src="static/linkedin_logo.png" alt="Linkedin Icon" class="social-icon"> LinkedIn
+            </a>
+
+            <a href="#">
+                <img src="static/portfolio_icon.png" alt="Portfolio Icon" class="social-icon"> Portfolio
+            </a>
+        </div>
+
+    </div>
+</header>
+
+<section id="experience" class="timeline-section">
+    <div class="timeline-box">
+        <h2>Work Experience</h2>
+
+        <div class="timeline">
+            <!-- 1 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date">Feb 2026 - Apr 2026</span>
+                <h3>Tech Trainee</h3>
+                <p>LaFosse Academy</p>
+            </div>
+            <!-- 2 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date">Sep 2025 - Feb 2026</span>
+                <h3>Electrical Labourer</h3>
+                <p>Interlinked</p>
+                <li>First fix tasks including cable pulling, trunking, conduit bending, and routing to specification </li>
+                <li> Second fix tasks involving installation of electrical systems, such as lighting, power, and containment </li>
+                <li>Supported fault-finding and basic testing under supervision of qualified electricians </li>
+                <p></p>
+            </div>
+            
+             <!-- 3 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date"> Nov 2025 - Aug 2025</span>
+                <h3>Research Intern</h3>
+                <p>Blizzard Institute</p>
+                <li> Compiled and normalised large-scale phosphoproteomics datasets (>90,000 phosphosites, 13,000+ proteins) to build a unified analysis framework.</li>
+                <li> Applied dimensionality reduction with methods such as clustering, Fisher score feature selection etc. </li>
+                <li> Developed machine learning models (Linear Regression, XGBoost) with cross-validation to infer protein–protein phosphorylation networks.</li>
+                <li> Evaluated models by benchmarking predictions against BioGRID interaction data to assess biological relevance.</li>
+                <li> Delivered a scalable computational framework offering insights into dynamic phosphorylation regulation and potential applications in disease research.</li>
+                <p></p>
+            </div>
+
+            <!-- 4 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date"> Nov 2023 - Oct 2024</span>
+                <h3>Clinical Data Coordinator I</h3>
+                <p>Medpace</p>
+                <li> Perform external data reconciliations to identify data discrepancies between databases </li>
+                <li> Train entry-level coordinators and delegate tasks to ensure project milestones are achieved </li>
+                <p></p>
+            </div>
+
+            <!-- 5 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date">Apr 2023 - Sep 2023</span>
+                <h3>Clinical Data Coordinator (Entry Level)</h3>
+                <p>Medpace</p>
+                <li>Assist in the preparation of data management documents such as eCRF specifications, Edit Check Specifications etc.</li>
+                <li>Knowledge of clinical data coding procedures and coding dictionaries to support standardized data transfer and management</li>
+                <li>Maintain data cleanup via edits and data queries on EDC systems, such as Rave, ClinTrak and Veeva</li>
+                <li>Maintain patient CRF and data query files</li>
+                <li>Report metrics and data trends to study teams</li>
+                <li>Validate database design and edit checks</li>
+                <p></p>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+<section id="education" class="timeline-section">
+    <div class="timeline-box">
+        <h2>Education</h2>
+
+        <div class="timeline">
+            <!-- 1 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date">2023 - 2025</span>
+                <h3>MSc Bioinformatics</h3>
+                <p>Queen Mary University of London</p>
+                <p>Distinction</p>
+            </div>
+            <!-- 2 -->
+            <div class="timeline-item">
+            <div class="timeline-item-content">
+                <span class="timeline-date">2019 - 2022</span>
+                <h3>BSc Biochemistry</h3>
+                <p>University of Westminster</p>
+                <p>1st Class Honours</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="skills-section">
+    <h2>Skills</h2>
+    
+    <div class="skills-category">
+        <h3>Programming</h3>
+        <div class="skills-list">
+            <span class="skill">Python (Pandas, NumPy, Scikit-learn, Flask)</span>
+            <span class="skill">SQL</span>
+            <span class="skill">R</span>
+            <span class="skill">Bash/Unix</span>
+            <span class="skill">JavaScript</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Data Science</h3>
+        <div class="skills-list">
+            <span class="skill">Data wrangling</span>
+            <span class="skill">Statistical modelling</span>
+            <span class="skill">Machine learning (SVM, Random Forest, XGBoost)</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Databases</h3>
+        <div class="skills-list">
+            <span class="skill">SQLAlchemy</span>
+            <span class="skill">MongoDB (Pymongo)</span>
+            <span class="skill">Relational & Non-relational systems</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Bioinformatics Tools</h3>
+        <div class="skills-list">
+            <span class="skill">MEGA</span>
+            <span class="skill">BEAST</span>
+            <span class="skill">Figtree</span>
+            <span class="skill">NCBI BLAST</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Data Visualisation</h3>
+        <div class="skills-list">
+            <span class="skill">Matplotlib</span>
+            <span class="skill">Seaborn</span>
+            <span class="skill">Power BI</span>
+            <span class="skill">Plotly</span>
+            <span class="skill">Excel (Pivot Tables, Macros, Power Query)</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Version Control</h3>
+        <div class="skills-list">
+            <span class="skill">Git/GitHub</span>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Web / JS Projects</h3>
+        <div class="skills-list">
+            <span class="skill">JS API</span>
+            <span class="skill">MVC Model Architecture</span>
+            <span class="skill">Node, Express, CORS</span>
+            <span class="skill">React</span>
+    </div>
+
+    <div class="skills-category">
+        <h3>Soft Skills</h3>
+        <div class="skills-list">
+            <span class="skill">Science communication</span>
+            <span class="skill">Technical writing</span>
+            <span class="skill">Teamwork</span>
+            <span class="skill">Mentoring</span>
+        </div>
+    </div>
+
+
+    </div>
+</section>
 
     <!-- Main Features -->
     <section class="container mt-5">
@@ -95,6 +291,8 @@
         </div>
     </section>
 
+
+
     <!-- Footer -->
     <footer class="text-center text-white bg-dark py-3 mt-5">
         <p>&copy; 2026 My Personal Website. All rights reserved.</p>
@@ -104,6 +302,6 @@
     <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"></script>
-
+</div>
 </body>
 </html>
